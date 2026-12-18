@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @mdrwsh
 - 🕵️ Pure love for problem-solving and logical thinking
-- 📌 Understanding above remembering
 - 📂 Checkout my projects!
 - 📫 How to reach me dxrwish0201@gmail.com
 
